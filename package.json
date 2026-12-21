@@ -156,7 +156,7 @@
     "test:fast": "npm run build && node tests/run-node.mjs fast"
   },
   "devDependencies": {
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "@playwright/test": "1.65.0"
   },
   "packageManager": "npm@12.2.2",
